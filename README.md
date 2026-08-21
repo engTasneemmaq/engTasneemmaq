@@ -1,7 +1,6 @@
 <header><h1 align="left">👋 Hi, I’m Tasnim Makableh</h1>
 <h2> 👀 I’m interested in software</h2>
 <h3 align="left">AI Engineer | LLMs, RAG & AI Agents | Python, FastAPI, Docker | AI Evaluation</h3>
-<h4>💞️ I’m looking to collaborate on software company</h4>
 
 </header>
 <br>
@@ -10,9 +9,8 @@
 <br>
 <br>
 
-## <a href="https://tasneem-portfolio.netlify.app/">My Portfolio Link👩🏻‍💻</a>
 
-<br>
+
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=engtasneemmaq&theme=radical)
 
