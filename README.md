@@ -1,6 +1,6 @@
-<header><h1 align="left">👋 Hi, I’m Tasneem maqableh</h1>
+<header><h1 align="left">👋 Hi, I’m Tasnim Makableh</h1>
 <h2> 👀 I’m interested in software</h2>
-<h3 align="left"> 👩🏻‍💻 Full stack developer 💻,With Telecommunication and Software Engineering Background 👩🏻‍💻</h3>
+<h3 align="left">AI Engineer | LLMs, RAG & AI Agents | Python, FastAPI, Docker | AI Evaluation</h3>
 <h4>💞️ I’m looking to collaborate on software company</h4>
 
 </header>
