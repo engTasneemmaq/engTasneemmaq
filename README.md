@@ -1,5 +1,4 @@
 <header><h1 align="left">👋 Hi, I’m Tasnim Makableh</h1>
-<h2> 👀 I’m interested in software</h2>
 <h3 align="left">AI Engineer | LLMs, RAG & AI Agents | Python, FastAPI, Docker | AI Evaluation</h3>
 
 </header>
@@ -8,8 +7,6 @@
 **Glad to see you here!** 🤩 🤩
 <br>
 <br>
-
-
 
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=engtasneemmaq&theme=radical)
