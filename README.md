@@ -45,10 +45,10 @@ Classifies support tickets and leaves uncertain cases for human review. This loc
 
 ## Technical focus
 
-- **Go systems programming** — CLI tools, concurrency, dependency graphs (DAGs), and atomic file operations
-- **AI evaluation** — coding benchmarks, LLM-as-a-judge calibration, hallucination testing, and Arabic language quality, including Levantine Arabic
-- **AI applications** — prompt design, hybrid retrieval, embeddings, and agent workflows
-- **Web development** — REST APIs and React interfaces. At Menadevs, I used React Router v7, Emotion, and Vite.
+- **Go systems programming**: CLI tools, concurrency, dependency graphs (DAGs), and atomic file operations
+- **AI evaluation**: coding benchmarks, LLM-as-a-judge calibration, hallucination testing, and Arabic language quality, including Levantine Arabic
+- **AI applications**: prompt design, hybrid retrieval, embeddings, and agent workflows
+- **Web development**: REST APIs and React interfaces. At Menadevs, I used React Router v7, Emotion, and Vite.
 
 ## Technologies
 
