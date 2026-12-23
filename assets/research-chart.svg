@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="232" viewBox="0 0 920 232" role="img" aria-label="Graduate Machine Learning Research Benchmarks at PSUT">
+  <defs>
+    <linearGradient id="rbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09101f"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="cyanBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Research Panel: Medical No-Show Prediction -->
+  <rect x="2" y="2" width="594" height="228" rx="14" fill="url(#rbg)" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1"/>
+  <rect x="20" y="18" width="142" height="22" rx="11" fill="#38bdf8" fill-opacity="0.12"/>
+  <text x="91" y="33" text-anchor="middle" fill="#38bdf8" font-family="Consolas, JetBrains Mono, monospace" font-size="10" font-weight="700">M.SC. RESEARCH · PSUT</text>
+  <text x="576" y="33" text-anchor="end" fill="#94a3b8" font-family="Consolas, JetBrains Mono, monospace" font-size="10.5">110,527 records · 128 configs</text>
+
+  <text x="20" y="61" fill="#f8fafc" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15.5" font-weight="700">Predicting Missed Medical Appointments (Leakage-Free Benchmark)</text>
+
+  <!-- Bar 1 -->
+  <text x="20" y="88" fill="#cbd5e1" font-family="Consolas, JetBrains Mono, monospace" font-size="10.8">Waiting Time Baseline (Time Split)</text>
+  <text x="576" y="88" text-anchor="end" fill="#38bdf8" font-family="Consolas, JetBrains Mono, monospace" font-size="10.8">ROC 0.690 · PR 0.278</text>
+  <rect x="20" y="95" width="556" height="9" rx="4.5" fill="#1e293b"/>
+  <rect x="20" y="95" width="383" height="9" rx="4.5" fill="url(#cyanBar)"/>
+
+  <!-- Bar 2 -->
+  <text x="20" y="124" fill="#cbd5e1" font-family="Consolas, JetBrains Mono, monospace" font-size="10.8">Gradient Boosting + History (Strict Split)</text>
+  <text x="576" y="124" text-anchor="end" fill="#34d399" font-family="Consolas, JetBrains Mono, monospace" font-size="10.8" font-weight="700">ROC 0.732 · PR 0.334</text>
+  <rect x="20" y="131" width="556" height="9" rx="4.5" fill="#1e293b"/>
+  <rect x="20" y="131" width="407" height="9" rx="4.5" fill="#34d399"/>
+
+  <!-- Bar 3 -->
+  <text x="20" y="160" fill="#cbd5e1" font-family="Consolas, JetBrains Mono, monospace" font-size="10.8">Target-Leakage Audit (Invalid Future Feature)</text>
+  <text x="576" y="160" text-anchor="end" fill="#fb7185" font-family="Consolas, JetBrains Mono, monospace" font-size="10.8" font-weight="700">ROC 0.971 · BLOCKED</text>
+  <rect x="20" y="167" width="556" height="9" rx="4.5" fill="#1e293b"/>
+  <rect x="20" y="167" width="540" height="9" rx="4.5" fill="#fb7185"/>
+
+  <!-- Bottom chips -->
+  <rect x="20" y="188" width="270" height="28" rx="8" fill="#050811" stroke="#34d399" stroke-opacity="0.25"/>
+  <text x="32" y="206" fill="#34d399" font-family="Consolas, JetBrains Mono, monospace" font-size="10.5" font-weight="700">Top-20% Tier: 37.5% capture (1.9x)</text>
+
+  <rect x="302" y="188" width="274" height="28" rx="8" fill="#050811" stroke="#38bdf8" stroke-opacity="0.25"/>
+  <text x="314" y="206" fill="#38bdf8" font-family="Consolas, JetBrains Mono, monospace" font-size="10.5">Paired Bootstrap: +0.057 PR AUC</text>
+
+  <!-- Right Research Panel: Alpha-Amylase -->
+  <rect x="610" y="2" width="308" height="228" rx="14" fill="url(#rbg)" stroke="#818cf8" stroke-opacity="0.25" stroke-width="1"/>
+  <rect x="628" y="18" width="134" height="22" rx="11" fill="#818cf8" fill-opacity="0.14"/>
+  <text x="695" y="33" text-anchor="middle" fill="#a5b4fc" font-family="Consolas, JetBrains Mono, monospace" font-size="10" font-weight="700">GRADUATE ML PROJECT</text>
+
+  <text x="628" y="61" fill="#f8fafc" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15.5" font-weight="700">Alpha-Amylase Regression</text>
+  <text x="628" y="83" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">Protein sequence &amp; physicochemical</text>
+  <text x="628" y="100" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">feature benchmarking under strict</text>
+  <text x="628" y="117" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">held-out test isolation.</text>
+
+  <rect x="628" y="132" width="272" height="38" rx="9" fill="#050811" stroke="#38bdf8" stroke-opacity="0.24"/>
+  <text x="642" y="149" fill="#38bdf8" font-family="Consolas, JetBrains Mono, monospace" font-size="14" font-weight="700">0.03084 MAE</text>
+  <text x="642" y="163" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Tuned Ridge Regression validation error</text>
+
+  <rect x="628" y="178" width="272" height="38" rx="9" fill="#050811" stroke="#818cf8" stroke-opacity="0.24"/>
+  <text x="642" y="195" fill="#a5b4fc" font-family="Consolas, JetBrains Mono, monospace" font-size="14" font-weight="700">3,706 Variants</text>
+  <text x="642" y="209" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Python · scikit-learn · Ridge · Leakage-free</text>
+</svg>

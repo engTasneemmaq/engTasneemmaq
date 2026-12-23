@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="205" viewBox="0 0 920 205" role="img" aria-label="Three Core Engineering Pillars">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1222"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1 -->
+  <rect x="2" y="2" width="294" height="201" rx="14" fill="url(#pbg)" stroke="#38bdf8" stroke-opacity="0.26" stroke-width="1"/>
+  <rect x="20" y="20" width="42" height="30" rx="8" fill="#38bdf8" fill-opacity="0.14"/>
+  <text x="41" y="40" text-anchor="middle" fill="#38bdf8" font-family="Consolas, JetBrains Mono, monospace" font-size="13" font-weight="700">{ }</text>
+  <text x="74" y="39" fill="#f8fafc" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">AI Agent Evaluation</text>
+  <text x="20" y="72" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">&gt; Multi-hour coding agent benchmarks</text>
+  <text x="20" y="94" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">&gt; 2-container offline Docker verifiers</text>
+  <text x="20" y="116" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">&gt; Deterministic + partial score gates</text>
+  <text x="20" y="138" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">&gt; Trajectory audits &amp; judge calibration</text>
+  <rect x="20" y="160" width="254" height="26" rx="7" fill="#050811" stroke="#38bdf8" stroke-opacity="0.22"/>
+  <text x="32" y="177" fill="#34d399" font-family="Consolas, JetBrains Mono, monospace" font-size="10.5">100% expert verdict alignment (5/5)</text>
+
+  <!-- Card 2 -->
+  <rect x="313" y="2" width="294" height="201" rx="14" fill="url(#pbg)" stroke="#818cf8" stroke-opacity="0.26" stroke-width="1"/>
+  <rect x="331" y="20" width="44" height="30" rx="8" fill="#818cf8" fill-opacity="0.16"/>
+  <text x="353" y="40" text-anchor="middle" fill="#818cf8" font-family="Consolas, JetBrains Mono, monospace" font-size="12" font-weight="700">RAG</text>
+  <text x="387" y="39" fill="#f8fafc" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Production AI &amp; RAG</text>
+  <text x="331" y="72" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">&gt; FastAPI retrieval microservices</text>
+  <text x="331" y="94" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">&gt; BM25 + dense search (Pinecone/Chroma)</text>
+  <text x="331" y="116" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">&gt; Reciprocal Rank Fusion &amp; citations</text>
+  <text x="331" y="138" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">&gt; Bilingual EN/AR red-teaming in CI</text>
+  <rect x="331" y="160" width="254" height="26" rx="7" fill="#050811" stroke="#818cf8" stroke-opacity="0.22"/>
+  <text x="343" y="177" fill="#38bdf8" font-family="Consolas, JetBrains Mono, monospace" font-size="10.5">grounded answers · CI regression gates</text>
+
+  <!-- Card 3 -->
+  <rect x="624" y="2" width="294" height="201" rx="14" fill="url(#pbg)" stroke="#34d399" stroke-opacity="0.26" stroke-width="1"/>
+  <rect x="642" y="20" width="44" height="30" rx="8" fill="#34d399" fill-opacity="0.14"/>
+  <text x="664" y="40" text-anchor="middle" fill="#34d399" font-family="Consolas, JetBrains Mono, monospace" font-size="12" font-weight="700">SYS</text>
+  <text x="698" y="39" fill="#f8fafc" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Full-Stack &amp; Backend</text>
+  <text x="642" y="72" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">&gt; Python, TypeScript, Go, Java APIs</text>
+  <text x="642" y="94" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">&gt; React, Next.js, NestJS, PostgreSQL</text>
+  <text x="642" y="116" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">&gt; Docker Compose &amp; GitHub Actions</text>
+  <text x="642" y="138" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">&gt; Race/leak debugging &amp; code reviews</text>
+  <rect x="642" y="160" width="254" height="26" rx="7" fill="#050811" stroke="#34d399" stroke-opacity="0.22"/>
+  <text x="654" y="177" fill="#a7f3d0" font-family="Consolas, JetBrains Mono, monospace" font-size="10.5">clean contracts · automated test suites</text>
+</svg>

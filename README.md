@@ -1,70 +1,164 @@
-# Hi, I'm Tasnim 👋
+<div align="center">
 
-### Software Engineer | AI Code Evaluation, LLMs & RAG | Go & Python
+<a href="https://tasnim-makableh.vercel.app/">
+  <img src="./assets/hero-banner.svg" alt="Tasnim Ali Makableh - Software & AI Engineer" width="100%" />
+</a>
 
-I'm Tasnim Ali Makableh, a software engineer based in Amman, Jordan. I build benchmarks for AI coding agents and develop applications that retrieve information, cite sources, and help people review AI-generated answers.
+<br />
 
-[LinkedIn](https://www.linkedin.com/in/tasneem-maqableh-1b9515249/) · [Email](mailto:engineer.ai.developer78@gmail.com) · [Featured projects](#featured-projects)
+<p>
+  <a href="https://tasnim-makableh.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-tasnim--makableh.vercel.app-0284c7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://tasnim-makableh.vercel.app/assets/cv/Tasnim_Makableh_CV_AI_Evaluation.pdf">
+    <img src="https://img.shields.io/badge/CV_(PDF)-AI_Evaluation-4f46e5?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="AI Evaluation CV" />
+  </a>
+  <a href="https://tasnim-makableh.vercel.app/assets/cv/Tasnim_Makableh_CV_Software_AI_Engineer.pdf">
+    <img src="https://img.shields.io/badge/CV_(PDF)-Software_%26_AI_Engineer-059669?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Software and AI Engineer CV" />
+  </a>
+  <a href="https://www.linkedin.com/in/tasneem-maqableh/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:tasneemmaq89@gmail.com">
+    <img src="https://img.shields.io/badge/Email-tasneemmaq89%40gmail.com-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
+  </a>
+</p>
 
-## Current work at G2i
+</div>
 
-**Software Engineer – AI Code Quality & Evaluation** · Contract · 2026–Present
+---
 
-I turn feature requests in open-source Go repositories into tasks for AI coding agents. Two examples are scheduling jobs that depend on one another and letting users save a restore plan and apply it later.
+## Engineering Focus
 
-- **Design the task.** I define expected behavior, write a reference implementation, and identify edge cases that could break existing workflows.
-- **Test the solution.** I build offline Docker environments and run integration tests, API contract checks, and static analysis with `golangci-lint`. I verify that the new tests fail on the original code and pass on the reference solution.
-- **Review the patch.** I check AI-generated changes for race conditions, goroutine leaks, missed errors, and backward compatibility issues.
-- **Calibrate the evaluator.** I compare LLM judge scores with human reviews, investigate disagreements, and refine the scoring criteria.
+<div align="center">
+  <img src="./assets/eval-console.svg" alt="Engineering Focus: AI Agent Evaluation, Production RAG, Full-Stack Systems" width="100%" />
+</div>
 
-## Featured projects
+---
 
-### [EvalGate](https://github.com/engTasneemmaq/evalgate) · [Live demo](https://evalgate.onrender.com/)
+## Featured Projects
 
-Compare two versions of an AI system before release. EvalGate runs the same checks on both sets of responses, flags regressions, and lets reviewers export decisions as JSON. The demo uses fictional, prerecorded responses.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/engTasneemmaq/evalgate">EvalGate: AI Release Gate &amp; Regression Comparator</a></h3>
+      <p>
+        <a href="https://evalgate.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-Open_App-10b981?style=flat-square&logo=render&logoColor=white" alt="EvalGate Live Demo" /></a>
+        <a href="https://github.com/engTasneemmaq/evalgate"><img src="https://img.shields.io/badge/Source-GitHub-1e293b?style=flat-square&logo=github" alt="EvalGate Repo" /></a>
+      </p>
+      <p>Release-gating platform comparing baseline and candidate AI outputs with deterministic pass/fail regression rules, side-by-side diffs, and structured JSON reviewer export.</p>
+      <p><code>Go</code> <code>React</code> <code>PostgreSQL</code> <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/engTasneemmaq/llm-evaluation-red-team-lab">LLM Evaluation &amp; Red-Team Lab</a></h3>
+      <p>
+        <a href="https://github.com/engTasneemmaq/llm-evaluation-red-team-lab"><img src="https://img.shields.io/badge/Bilingual-EN_%26_AR-4f46e5?style=flat-square" alt="Bilingual EN and AR" /></a>
+        <a href="https://github.com/engTasneemmaq/llm-evaluation-red-team-lab"><img src="https://img.shields.io/badge/Source-GitHub-1e293b?style=flat-square&logo=github" alt="LLM Eval Lab Repo" /></a>
+      </p>
+      <p>Repeatable English and Arabic evaluation suite testing factuality, instruction following, JSON schema compliance, and adversarial robustness with automated HTML/JSON CI reports.</p>
+      <p><code>Python</code> <code>pytest</code> <code>Docker</code> <code>GitHub Actions</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/engTasneemmaq/hybrid-rag-knowledge-assistant">Hybrid RAG Knowledge Assistant</a></h3>
+      <p>
+        <a href="https://github.com/engTasneemmaq/hybrid-rag-knowledge-assistant"><img src="https://img.shields.io/badge/Retrieval-BM25_%2B_Dense_RRF-0284c7?style=flat-square" alt="Hybrid RAG" /></a>
+        <a href="https://github.com/engTasneemmaq/hybrid-rag-knowledge-assistant"><img src="https://img.shields.io/badge/Source-GitHub-1e293b?style=flat-square&logo=github" alt="Hybrid RAG Repo" /></a>
+      </p>
+      <p>Grounded QA service combining BM25 lexical search and dense embeddings via Reciprocal Rank Fusion, complete with inline source citations and CI retrieval benchmarks.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>BM25</code> <code>Docker</code> <code>pytest</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/engTasneemmaq/queuepilot">QueuePilot: Human-in-the-Loop Ticket Classifier</a></h3>
+      <p>
+        <a href="https://github.com/engTasneemmaq/queuepilot"><img src="https://img.shields.io/badge/ML_Workflow-Confidence_Deferral-0d9488?style=flat-square" alt="Confidence Deferral" /></a>
+        <a href="https://github.com/engTasneemmaq/queuepilot"><img src="https://img.shields.io/badge/Source-GitHub-1e293b?style=flat-square&logo=github" alt="QueuePilot Repo" /></a>
+      </p>
+      <p>Support ticket triage app powered by multinomial Naive Bayes that routes low-confidence predictions to human reviewers, persists corrections in SQLite, and tracks held-out metrics.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Python</code> <code>SQLite</code> <code>Docker</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/engTasneemmaq/bounty_board">Bounty Board: Full-Stack Milestone &amp; Application Platform</a></h3>
+      <p>
+        <a href="https://github.com/engTasneemmaq/bounty_board"><img src="https://img.shields.io/badge/Frontend-React-0284c7?style=flat-square&logo=react&logoColor=white" alt="Frontend Repo" /></a>
+        <a href="https://github.com/engTasneemmaq/bounty_board_backend"><img src="https://img.shields.io/badge/Backend-NestJS-e11d48?style=flat-square&logo=nestjs&logoColor=white" alt="Backend Repo" /></a>
+      </p>
+      <p>Full-stack milestone and application tracking platform with JWT authentication, Swagger-documented NestJS REST APIs, Jest tests, notifications, and multi-service Docker Compose with PostgreSQL.</p>
+      <p><code>React</code> <code>NestJS</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Docker Compose</code> <code>Jest</code></p>
+    </td>
+  </tr>
+</table>
 
-**Go · React · PostgreSQL · Docker**
+---
 
-### [Hybrid RAG Knowledge Assistant](https://github.com/engTasneemmaq/hybrid-rag-knowledge-assistant)
+## Graduate ML Research (PSUT)
 
-Combines BM25 keyword search and semantic search using Reciprocal Rank Fusion. Answers include source citations and line references so readers can check the evidence. The project includes retrieval evaluation and automated tests.
+<div align="center">
+  <img src="./assets/research-chart.svg" alt="PSUT Graduate Machine Learning Research Benchmarks" width="100%" />
+</div>
 
-**Python · FastAPI · BM25 · Docker · pytest · GitHub Actions**
+---
 
-### [LLM Evaluation & Red-Team Lab](https://github.com/engTasneemmaq/llm-evaluation-red-team-lab)
+## Experience & Credentials
 
-Tests English and Arabic responses for factual accuracy, instruction following, valid JSON, and robustness to prompt changes. Generates HTML and JSON reports with scores, latency, and estimated cost.
+<details open>
+<summary><b>Career Snapshot (5+ Years Across AI Evaluation, Production AI &amp; Full-Stack)</b></summary>
+<br />
 
-**Python · pytest · Docker · CI**
+| Period | Role | Organization | Highlights |
+| :--- | :--- | :--- | :--- |
+| **Nov 2026 - Dec 2026** | Software Engineer, AI Agent Evaluation &amp; Benchmarks | **G2i** *(Contract, Remote)* | Authored multi-hour coding benchmarks, isolated 2-container offline Docker verifiers (`no-network`), trajectory/race/leak audits, and 100% (5/5) LLM-judge calibration. |
+| **2024 - Jun 2026** | AI &amp; Full-Stack Software Engineer | **Menadevs Company** | Built Python/FastAPI RAG services (Pinecone, ChromaDB) with retrieval evaluation, React interfaces, and led the night-shift engineering team. |
+| **2023 - Sep 2026** | Freelance AI Evaluation &amp; Benchmark Specialist | **Global AI Platforms** | Audited coding-agent workflows end to end, authored adversarial unit tests, resolved rubric disagreements, and evaluated bilingual EN/AR tasks. |
+| **2022 - 2024** | Teaching Assistant, Software Engineering &amp; AI | **ASAC / LTUC** | Taught Java, SQL, full-stack web development (React/JS), Linux, and introductory AI; supervised capstone teams. |
+| **2021 - 2022** | Software Engineer | **Tamatem Games** | Delivered backend APIs, full-stack web applications, and internal dashboards supporting live teams. |
 
-### [QueuePilot](https://github.com/engTasneemmaq/queuepilot)
+</details>
 
-Classifies support tickets and leaves uncertain cases for human review. This local prototype saves corrections and includes API smoke tests and a small held-out evaluation.
+<details>
+<summary><b>Education &amp; Recent Certifications</b></summary>
+<br />
 
-**Next.js · TypeScript · Python · Naive Bayes · SQLite · Docker**
+- **M.Sc. in Intelligent Systems Engineering** *(In Progress)* · Princess Sumaya University for Technology (PSUT)
+- **B.Sc. in Communications &amp; Software Engineering** · Al-Balqa Applied University
+- **Mastering LLM Evaluation: Build Reliable Scalable AI Systems** · School of AI (Coursera, Dec 2026)
+- **Machine Learning Foundations: A Case Study Approach** · University of Washington (Coursera, Dec 2026)
+- **AI Fundamentals &amp; Python for Data Science, AI &amp; Development** · Google &amp; IBM (Coursera, 2024 - 2026)
+- **CCNA · TypeScript Certificate · Full-Stack JS Bootcamp (360 hrs)** · Cisco &amp; LTUC
 
-## Technical focus
+</details>
 
-- **Go systems programming**: CLI tools, concurrency, dependency graphs (DAGs), and atomic file operations
-- **AI evaluation**: coding benchmarks, LLM-as-a-judge calibration, hallucination testing, and Arabic language quality, including Levantine Arabic
-- **AI applications**: prompt design, hybrid retrieval, embeddings, and agent workflows
-- **Web development**: REST APIs and React interfaces. At Menadevs, I used React Router v7, Emotion, and Vite.
+---
 
-## Technologies
+## Technical Stack
 
-![Go](https://img.shields.io/badge/Go-007D9C?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<div align="center">
 
-- **AI and retrieval** — LangChain, Hugging Face, OpenAI API, Pinecone, ChromaDB
-- **Data** — PostgreSQL, MongoDB, SQLite
-- **Testing and delivery** — Git, GitHub Actions, Linux, pytest, Jest, golangci-lint, AWS
+![Python](https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=38bdf8)
+![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=38bdf8)
+![Go](https://img.shields.io/badge/Go-0f172a?style=for-the-badge&logo=go&logoColor=38bdf8)
+![Java](https://img.shields.io/badge/Java-0f172a?style=for-the-badge&logo=openjdk&logoColor=818cf8)
+![FastAPI](https://img.shields.io/badge/FastAPI-0f172a?style=for-the-badge&logo=fastapi&logoColor=34d399)
+![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=38bdf8)
+![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=for-the-badge&logo=nextdotjs&logoColor=ffffff)
+![NestJS](https://img.shields.io/badge/NestJS-0f172a?style=for-the-badge&logo=nestjs&logoColor=fb7185)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=38bdf8)
+![Docker](https://img.shields.io/badge/Docker-0f172a?style=for-the-badge&logo=docker&logoColor=38bdf8)
+![pytest](https://img.shields.io/badge/pytest-0f172a?style=for-the-badge&logo=pytest&logoColor=fbbf24)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0f172a?style=for-the-badge&logo=scikitlearn&logoColor=fbbf24)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0f172a?style=for-the-badge&logo=githubactions&logoColor=818cf8)
+![Linux](https://img.shields.io/badge/Linux-0f172a?style=for-the-badge&logo=linux&logoColor=34d399)
 
-## Get in touch
+</div>
 
-I'm open to remote roles and international contracts in AI engineering, coding-agent evaluation, and backend development.
+---
 
-[LinkedIn](https://www.linkedin.com/in/tasneem-maqableh-1b9515249/) · [engineer.ai.developer78@gmail.com](mailto:engineer.ai.developer78@gmail.com)
+<div align="center">
+  <b>Interested in working together on AI Engineering, LLM Evaluation, or Full-Stack Systems?</b><br />
+  <a href="https://tasnim-makableh.vercel.app/">Explore Interactive Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/tasneem-maqableh/">Message on LinkedIn</a> ·
+  <a href="mailto:tasneemmaq89@gmail.com">tasneemmaq89@gmail.com</a>
+</div>
