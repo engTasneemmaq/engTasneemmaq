@@ -80,7 +80,16 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/engTasneemmaq/agent-sandbox-eval">Agent Sandbox &amp; Trajectory Evaluator</a></h3>
+      <p>
+        <a href="https://github.com/engTasneemmaq/agent-sandbox-eval"><img src="https://img.shields.io/badge/Agents-MCP_%2B_Sandbox-0284c7?style=flat-square" alt="Agent Sandbox" /></a>
+        <a href="https://github.com/engTasneemmaq/agent-sandbox-eval"><img src="https://img.shields.io/badge/Source-GitHub-1e293b?style=flat-square&logo=github" alt="Agent Sandbox Repo" /></a>
+      </p>
+      <p>Multi-step tool-calling AI agent runtime with read-only SQL isolation, tenant scoping, PII redaction, loop circuit breakers, MCP tool schemas, and bilingual EN/AR trajectory CI verification.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>MCP</code> <code>SQLite</code> <code>Docker</code> <code>pytest</code></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/engTasneemmaq/bounty_board">Bounty Board: Full-Stack Milestone &amp; Application Platform</a></h3>
       <p>
         <a href="https://github.com/engTasneemmaq/bounty_board"><img src="https://img.shields.io/badge/Frontend-React-0284c7?style=flat-square&logo=react&logoColor=white" alt="Frontend Repo" /></a>
@@ -97,7 +106,14 @@
 ## Graduate ML Research (PSUT)
 
 <div align="center">
-  <img src="./assets/research-chart.svg" alt="PSUT Graduate Machine Learning Research Benchmarks" width="100%" />
+  <a href="https://github.com/engTasneemmaq/medical-noshow-leakage-audit">
+    <img src="./assets/research-chart.svg" alt="PSUT Graduate Machine Learning Research Benchmarks" width="100%" />
+  </a>
+  <p>
+    <a href="https://github.com/engTasneemmaq/medical-noshow-leakage-audit">
+      <img src="https://img.shields.io/badge/Research_Repo-medical--noshow--leakage--audit-059669?style=flat-square&logo=github" alt="Medical No-Show Research Repo" />
+    </a>
+  </p>
 </div>
 
 ---
