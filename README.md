@@ -105,7 +105,7 @@
 ## Experience & Credentials
 
 <details open>
-<summary><b>Career Snapshot (5+ Years Across AI Evaluation, Production AI &amp; Full-Stack)</b></summary>
+<summary><b>Career Snapshot (4+ Years Across AI Evaluation, Production AI &amp; Full-Stack)</b></summary>
 <br />
 
 | Period | Role | Organization | Highlights |
@@ -114,7 +114,6 @@
 | **2024 - Jun 2026** | AI &amp; Full-Stack Software Engineer | **Menadevs Company** | Built Python/FastAPI RAG services (Pinecone, ChromaDB) with retrieval evaluation, React interfaces, and led the night-shift engineering team. |
 | **2023 - Sep 2026** | Freelance AI Evaluation &amp; Benchmark Specialist | **Global AI Platforms** | Audited coding-agent workflows end to end, authored adversarial unit tests, resolved rubric disagreements, and evaluated bilingual EN/AR tasks. |
 | **2022 - 2024** | Teaching Assistant, Software Engineering &amp; AI | **ASAC / LTUC** | Taught Java, SQL, full-stack web development (React/JS), Linux, and introductory AI; supervised capstone teams. |
-| **2021 - 2022** | Software Engineer | **Tamatem Games** | Delivered backend APIs, full-stack web applications, and internal dashboards supporting live teams. |
 
 </details>
 
