@@ -55,7 +55,7 @@
         <a href="https://github.com/engTasneemmaq/llm-evaluation-red-team-lab"><img src="https://img.shields.io/badge/Bilingual-EN_%26_AR-4f46e5?style=flat-square" alt="Bilingual EN and AR" /></a>
         <a href="https://github.com/engTasneemmaq/llm-evaluation-red-team-lab"><img src="https://img.shields.io/badge/Source-GitHub-1e293b?style=flat-square&logo=github" alt="LLM Eval Lab Repo" /></a>
       </p>
-      <p>Repeatable English and Arabic evaluation suite testing factuality, instruction following, JSON schema compliance, and adversarial robustness with automated HTML/JSON CI reports.</p>
+      <p>Repeatable English and Arabic evaluation suite with structured <code>traces.jsonl</code> logging (p50/p95 latency), judge-vs-human calibration (Cohen's Kappa), and a baseline-vs-candidate CI regression gate.</p>
       <p><code>Python</code> <code>pytest</code> <code>Docker</code> <code>GitHub Actions</code></p>
     </td>
   </tr>
