@@ -60,7 +60,7 @@
     <!-- Metrics strip -->
     <line x1="34" y1="184" x2="520" y2="184" stroke="#94a3b8" stroke-opacity="0.18" stroke-width="1"/>
 
-    <text x="34" y="212" fill="#f8fafc" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="800">4+ yrs</text>
+    <text x="34" y="212" fill="#f8fafc" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="800">5+ yrs</text>
     <text x="34" y="230" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">Software &amp; AI Engineering</text>
 
     <text x="195" y="212" fill="#38bdf8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="800">100%</text>
