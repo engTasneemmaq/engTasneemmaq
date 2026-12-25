@@ -101,6 +101,12 @@
   </tr>
 </table>
 
+<p align="center">
+  Also featured: <b>Bounty Board (Full-Stack Milestone Platform)</b> ·
+  <a href="https://github.com/engTasneemmaq/bounty_board">React Frontend (CI Green)</a> ·
+  <a href="https://github.com/engTasneemmaq/bounty_board_backend">NestJS + PostgreSQL Backend (CI Green)</a>
+</p>
+
 ---
 
 ## Graduate ML Research (PSUT)
