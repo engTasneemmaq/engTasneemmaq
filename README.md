@@ -41,6 +41,26 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/engTasneemmaq/streamguard">StreamGuard: Real-Time LLM Gateway &amp; Guardrails</a></h3>
+      <p>
+        <a href="https://engtasneemmaq.github.io/streamguard/"><img src="https://img.shields.io/badge/Live_Playground-Open_App-0284c7?style=flat-square&logo=githubpages&logoColor=white" alt="StreamGuard Live Playground" /></a>
+        <a href="https://github.com/engTasneemmaq/streamguard"><img src="https://img.shields.io/badge/Source-GitHub-1e293b?style=flat-square&logo=github" alt="StreamGuard Repo" /></a>
+      </p>
+      <p>OpenAI-compatible SSE &amp; WebSocket streaming LLM router with 3-state circuit-breaker failover, sliding-window EN/AR PII redaction (&lt;0.1 ms P50 overhead), Prometheus <code>/metrics</code>, and Kubernetes HPA manifests.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>WebSockets</code> <code>Kubernetes</code> <code>Prometheus</code> <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/engTasneemmaq/agent-sandbox-eval">Agent Sandbox &amp; Trajectory Evaluator</a></h3>
+      <p>
+        <a href="https://github.com/engTasneemmaq/agent-sandbox-eval"><img src="https://img.shields.io/badge/Agents-MCP_%2B_Sandbox-4f46e5?style=flat-square" alt="Agent Sandbox" /></a>
+        <a href="https://github.com/engTasneemmaq/agent-sandbox-eval"><img src="https://img.shields.io/badge/Source-GitHub-1e293b?style=flat-square&logo=github" alt="Agent Sandbox Repo" /></a>
+      </p>
+      <p>Multi-step tool-calling AI agent runtime with read-only SQL isolation, tenant scoping, PII redaction, loop circuit breakers, MCP tool schemas, and bilingual EN/AR trajectory CI verification.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>MCP</code> <code>SQLite</code> <code>Docker</code> <code>pytest</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/engTasneemmaq/evalgate">EvalGate: AI Release Gate &amp; Regression Comparator</a></h3>
       <p>
         <a href="https://evalgate.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-Open_App-10b981?style=flat-square&logo=render&logoColor=white" alt="EvalGate Live Demo" /></a>
@@ -77,26 +97,6 @@
       </p>
       <p>Support ticket triage app powered by multinomial Naive Bayes that routes low-confidence predictions to human reviewers, persists corrections in SQLite, and tracks held-out metrics.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Python</code> <code>SQLite</code> <code>Docker</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/engTasneemmaq/agent-sandbox-eval">Agent Sandbox &amp; Trajectory Evaluator</a></h3>
-      <p>
-        <a href="https://github.com/engTasneemmaq/agent-sandbox-eval"><img src="https://img.shields.io/badge/Agents-MCP_%2B_Sandbox-0284c7?style=flat-square" alt="Agent Sandbox" /></a>
-        <a href="https://github.com/engTasneemmaq/agent-sandbox-eval"><img src="https://img.shields.io/badge/Source-GitHub-1e293b?style=flat-square&logo=github" alt="Agent Sandbox Repo" /></a>
-      </p>
-      <p>Multi-step tool-calling AI agent runtime with read-only SQL isolation, tenant scoping, PII redaction, loop circuit breakers, MCP tool schemas, and bilingual EN/AR trajectory CI verification.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>MCP</code> <code>SQLite</code> <code>Docker</code> <code>pytest</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/engTasneemmaq/bounty_board">Bounty Board: Full-Stack Milestone &amp; Application Platform</a></h3>
-      <p>
-        <a href="https://github.com/engTasneemmaq/bounty_board"><img src="https://img.shields.io/badge/Frontend-React-0284c7?style=flat-square&logo=react&logoColor=white" alt="Frontend Repo" /></a>
-        <a href="https://github.com/engTasneemmaq/bounty_board_backend"><img src="https://img.shields.io/badge/Backend-NestJS-e11d48?style=flat-square&logo=nestjs&logoColor=white" alt="Backend Repo" /></a>
-      </p>
-      <p>Full-stack milestone and application tracking platform with JWT authentication, Swagger-documented NestJS REST APIs, Jest tests, notifications, and multi-service Docker Compose with PostgreSQL.</p>
-      <p><code>React</code> <code>NestJS</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Docker Compose</code> <code>Jest</code></p>
     </td>
   </tr>
 </table>
@@ -163,6 +163,8 @@
 ![NestJS](https://img.shields.io/badge/NestJS-0f172a?style=for-the-badge&logo=nestjs&logoColor=fb7185)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=38bdf8)
 ![Docker](https://img.shields.io/badge/Docker-0f172a?style=for-the-badge&logo=docker&logoColor=38bdf8)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0f172a?style=for-the-badge&logo=kubernetes&logoColor=38bdf8)
+![Prometheus](https://img.shields.io/badge/Prometheus-0f172a?style=for-the-badge&logo=prometheus&logoColor=fb7185)
 ![pytest](https://img.shields.io/badge/pytest-0f172a?style=for-the-badge&logo=pytest&logoColor=fbbf24)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-0f172a?style=for-the-badge&logo=scikitlearn&logoColor=fbbf24)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0f172a?style=for-the-badge&logo=githubactions&logoColor=818cf8)
