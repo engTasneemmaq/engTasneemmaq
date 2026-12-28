@@ -50,6 +50,17 @@
       <p><code>Python</code> <code>FastAPI</code> <code>WebSockets</code> <code>Kubernetes</code> <code>Prometheus</code> <code>Docker</code></p>
     </td>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/engTasneemmaq/lora-eval-bench">LoRA Eval Bench: PEFT Fine-Tuning &amp; Rank Sweep</a></h3>
+      <p>
+        <a href="https://engtasneemmaq.github.io/lora-eval-bench/"><img src="https://img.shields.io/badge/Live_Dashboard-Open_App-0284c7?style=flat-square&logo=githubpages&logoColor=white" alt="LoRA Eval Bench Live Dashboard" /></a>
+        <a href="https://github.com/engTasneemmaq/lora-eval-bench"><img src="https://img.shields.io/badge/Source-GitHub-1e293b?style=flat-square&logo=github" alt="LoRA Eval Bench Repo" /></a>
+      </p>
+      <p>From-scratch PyTorch LoRA adapters and Hugging Face PEFT/4-bit QLoRA pipeline benchmarking rank sweeps (r=2..16) vs full FT on zero-leakage EN/AR splits (3.54% params, 25.6x smaller adapter, 0.0638 ECE).</p>
+      <p><code>PyTorch</code> <code>LoRA/PEFT</code> <code>QLoRA</code> <code>Scikit-Learn</code> <code>Docker</code> <code>pytest</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/engTasneemmaq/agent-sandbox-eval">Agent Sandbox &amp; Trajectory Evaluator</a></h3>
       <p>
         <a href="https://github.com/engTasneemmaq/agent-sandbox-eval"><img src="https://img.shields.io/badge/Agents-MCP_%2B_Sandbox-4f46e5?style=flat-square" alt="Agent Sandbox" /></a>
@@ -58,8 +69,6 @@
       <p>Multi-step tool-calling AI agent runtime with read-only SQL isolation, tenant scoping, PII redaction, loop circuit breakers, MCP tool schemas, and bilingual EN/AR trajectory CI verification.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>MCP</code> <code>SQLite</code> <code>Docker</code> <code>pytest</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/engTasneemmaq/evalgate">EvalGate: AI Release Gate &amp; Regression Comparator</a></h3>
       <p>
@@ -69,6 +78,8 @@
       <p>Release-gating platform comparing baseline and candidate AI outputs with deterministic pass/fail regression rules, side-by-side diffs, and structured JSON reviewer export.</p>
       <p><code>Go</code> <code>React</code> <code>PostgreSQL</code> <code>Docker</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/engTasneemmaq/llm-evaluation-red-team-lab">LLM Evaluation &amp; Red-Team Lab</a></h3>
       <p>
@@ -78,8 +89,6 @@
       <p>Repeatable English and Arabic evaluation suite with structured <code>traces.jsonl</code> logging (p50/p95 latency), judge-vs-human calibration (Cohen's Kappa), and a baseline-vs-candidate CI regression gate.</p>
       <p><code>Python</code> <code>pytest</code> <code>Docker</code> <code>GitHub Actions</code></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/engTasneemmaq/hybrid-rag-knowledge-assistant">Hybrid RAG Knowledge Assistant</a></h3>
       <p>
@@ -88,15 +97,6 @@
       </p>
       <p>Grounded QA service combining BM25 lexical search and dense embeddings via Reciprocal Rank Fusion, complete with inline source citations and CI retrieval benchmarks.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>BM25</code> <code>Docker</code> <code>pytest</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/engTasneemmaq/queuepilot">QueuePilot: Human-in-the-Loop Ticket Classifier</a></h3>
-      <p>
-        <a href="https://github.com/engTasneemmaq/queuepilot"><img src="https://img.shields.io/badge/ML_Workflow-Confidence_Deferral-0d9488?style=flat-square" alt="Confidence Deferral" /></a>
-        <a href="https://github.com/engTasneemmaq/queuepilot"><img src="https://img.shields.io/badge/Source-GitHub-1e293b?style=flat-square&logo=github" alt="QueuePilot Repo" /></a>
-      </p>
-      <p>Support ticket triage app powered by multinomial Naive Bayes that routes low-confidence predictions to human reviewers, persists corrections in SQLite, and tracks held-out metrics.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Python</code> <code>SQLite</code> <code>Docker</code></p>
     </td>
   </tr>
 </table>
@@ -173,6 +173,7 @@
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-0f172a?style=for-the-badge&logo=kubernetes&logoColor=38bdf8)
 ![Prometheus](https://img.shields.io/badge/Prometheus-0f172a?style=for-the-badge&logo=prometheus&logoColor=fb7185)
 ![pytest](https://img.shields.io/badge/pytest-0f172a?style=for-the-badge&logo=pytest&logoColor=fbbf24)
+![PyTorch](https://img.shields.io/badge/PyTorch-0f172a?style=for-the-badge&logo=pytorch&logoColor=fb7185)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-0f172a?style=for-the-badge&logo=scikitlearn&logoColor=fbbf24)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0f172a?style=for-the-badge&logo=githubactions&logoColor=818cf8)
 ![Linux](https://img.shields.io/badge/Linux-0f172a?style=for-the-badge&logo=linux&logoColor=34d399)
