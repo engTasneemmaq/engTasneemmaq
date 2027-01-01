@@ -153,6 +153,7 @@
 
 | Period | Role | Organization | Highlights |
 | :--- | :--- | :--- | :--- |
+| **Dec 2026 - Present** | AI Language &amp; Cultural Evaluation Specialist | **Centific / OneForma** *(Contract, Remote)* | Authored localized conversational AI evaluation benchmarks and cultural-nuance guidelines (chat &amp; voice support) for Jordanian Arabic (`ar_JO`) and English (`en_JO`) locales. |
 | **Nov 2026 - Dec 2026** | Software Engineer, AI Agent Evaluation &amp; Benchmarks | **G2i** *(Contract, Remote)* | Authored multi-hour coding benchmarks, isolated 2-container offline Docker verifiers (`no-network`), trajectory/race/leak audits, and 100% (5/5) LLM-judge calibration. |
 | **2024 - Jun 2026** | AI &amp; Full-Stack Software Engineer | **Menadevs Company** | Built Python/FastAPI RAG services (Pinecone, ChromaDB), full-stack Bounty Board, HR &amp; employee attendance systems, and progressed from Submitter to Reviewer for multi-domain EN/AR prompt authoring; led night-shift engineering team. |
 | **2023 - Sep 2026** | AI Evaluation &amp; Benchmark Specialist | **Snorkel AI &amp; Global AI Platforms** | Served as Contributor, Reviewer, Rubric Author, and Adjustment Reviewer across terminal/CLI &amp; coding agent benchmarks, STEM math/physics evaluation, rubric engineering, and bilingual EN/AR QA. |
