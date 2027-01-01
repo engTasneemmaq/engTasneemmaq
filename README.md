@@ -99,13 +99,33 @@
       <p><code>Python</code> <code>FastAPI</code> <code>BM25</code> <code>Docker</code> <code>pytest</code></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/engTasneemmaq/llm-rubric-eval-studio">LLM Rubric Eval Studio: Multi-Role QA &amp; IAA Workbench</a></h3>
+      <p>
+        <a href="https://engtasneemmaq.github.io/llm-rubric-eval-studio/"><img src="https://img.shields.io/badge/Live_Demo-Open_App-0284c7?style=flat-square&logo=githubpages&logoColor=white" alt="LLM Rubric Eval Studio Live" /></a>
+        <a href="https://github.com/engTasneemmaq/llm-rubric-eval-studio"><img src="https://img.shields.io/badge/Source-GitHub-1e293b?style=flat-square&logo=github" alt="LLM Rubric Eval Studio Repo" /></a>
+      </p>
+      <p>Full-stack side-by-side LLM evaluation studio with 5-criterion weighted rubrics, Submitter → Reviewer → Adjustment Reviewer audit trail, live Cohen's Kappa IAA analytics, and RLHF JSONL export.</p>
+      <p><code>Python</code> <code>SQLite</code> <code>REST API</code> <code>Cohen's Kappa</code> <code>RLHF JSONL</code> <code>CI</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/engTasneemmaq/mini-terminal-bench">Mini-Terminal-Bench: Sandboxed Coding &amp; STEM Agent Suite</a></h3>
+      <p>
+        <a href="https://engtasneemmaq.github.io/mini-terminal-bench/"><img src="https://img.shields.io/badge/Live_Leaderboard-Open_App-10b981?style=flat-square&logo=githubpages&logoColor=white" alt="Mini-Terminal-Bench Live" /></a>
+        <a href="https://github.com/engTasneemmaq/mini-terminal-bench"><img src="https://img.shields.io/badge/Source-GitHub-1e293b?style=flat-square&logo=github" alt="Mini-Terminal-Bench Repo" /></a>
+      </p>
+      <p>Sandboxed 10-task benchmark spanning Coding, CLI Ops, Security, STEM Math/Physics (RK4/Simpson), Finance (IRR), SQL, and Arabic NLP with isolated subprocess grading and automated Error Taxonomy reports.</p>
+      <p><code>Python</code> <code>Benchmarks</code> <code>Subprocess Isolation</code> <code>STEM</code> <code>GitHub Actions</code></p>
+    </td>
+  </tr>
 </table>
 
 <p align="center">
-  Also featured: <b>Bounty Board (Full-Stack Milestone Platform)</b> ·
-  <a href="https://bounty-board-tasnim.vercel.app/">Live Demo (Vercel)</a> ·
-  <a href="https://github.com/engTasneemmaq/bounty_board">React Frontend (CI Green)</a> ·
-  <a href="https://github.com/engTasneemmaq/bounty_board_backend">NestJS + PostgreSQL Backend (CI Green)</a>
+  Also featured (Full-Stack Apps with Live Demos):
+  <b><a href="https://engtasneemmaq.github.io/hr-attendance-hub/">HR &amp; Attendance Hub</a></b> (<a href="https://github.com/engTasneemmaq/hr-attendance-hub">Repo</a>) ·
+  <b><a href="https://engtasneemmaq.github.io/dev-bounty-board/">Dev Bounty Board</a></b> (<a href="https://github.com/engTasneemmaq/dev-bounty-board">Repo</a>) ·
+  <b>Bounty Board (React + NestJS)</b> (<a href="https://bounty-board-tasnim.vercel.app/">Vercel</a> · <a href="https://github.com/engTasneemmaq/bounty_board">Frontend</a> · <a href="https://github.com/engTasneemmaq/bounty_board_backend">Backend</a>)
 </p>
 
 ---
@@ -134,8 +154,8 @@
 | Period | Role | Organization | Highlights |
 | :--- | :--- | :--- | :--- |
 | **Nov 2026 - Dec 2026** | Software Engineer, AI Agent Evaluation &amp; Benchmarks | **G2i** *(Contract, Remote)* | Authored multi-hour coding benchmarks, isolated 2-container offline Docker verifiers (`no-network`), trajectory/race/leak audits, and 100% (5/5) LLM-judge calibration. |
-| **2024 - Jun 2026** | AI &amp; Full-Stack Software Engineer | **Menadevs Company** | Built Python/FastAPI RAG services (Pinecone, ChromaDB) with retrieval evaluation, React interfaces, and led the night-shift engineering team. |
-| **2023 - Sep 2026** | Freelance AI Evaluation &amp; Benchmark Specialist | **Global AI Platforms** | Audited coding-agent workflows end to end, authored adversarial unit tests, resolved rubric disagreements, and evaluated bilingual EN/AR tasks. |
+| **2024 - Jun 2026** | AI &amp; Full-Stack Software Engineer | **Menadevs Company** | Built Python/FastAPI RAG services (Pinecone, ChromaDB), full-stack Bounty Board, HR &amp; employee attendance systems, and progressed from Submitter to Reviewer for multi-domain EN/AR prompt authoring; led night-shift engineering team. |
+| **2023 - Sep 2026** | AI Evaluation &amp; Benchmark Specialist | **Snorkel AI &amp; Global AI Platforms** | Served as Contributor, Reviewer, Rubric Author, and Adjustment Reviewer across terminal/CLI &amp; coding agent benchmarks, STEM math/physics evaluation, rubric engineering, and bilingual EN/AR QA. |
 | **2022 - 2024** | Teaching Assistant, Software Engineering &amp; AI | **ASAC / LTUC** | Taught Java, SQL, full-stack web development (React/JS), Linux, and introductory AI; supervised capstone teams. |
 | **2013 - 2016** | Network Engineer | **Me-Marketer &amp; TIITCO** | Configured and maintained enterprise LAN/WAN routers, switches, firewalls, security policies, and network reliability. |
 
